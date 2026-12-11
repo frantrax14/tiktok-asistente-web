@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asistente TikTok</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6}</style></head>
+<body>
+<h1>Asistente TikTok</h1>
+<p id="info">Herramienta personal de escritorio que sube los vídeos creados por su propietario a los borradores de su propia cuenta de TikTok, para que él los revise y publique manualmente.</p>
+<p><a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Términos de uso</a></p>
+<script>
+// Tras aceptar en TikTok, devolvemos el código al programa que corre en tu ordenador.
+if (location.search.includes("code=") || location.search.includes("error=")) {
+  document.getElementById("info").innerHTML = "<b>Volviendo a tu ordenador…</b><br>Si no pasa nada, asegúrate de que el instalador sigue abierto.";
+  location.replace("http://127.0.0.1:8765/callback" + location.search);
+}
+</script>
+</body></html>
